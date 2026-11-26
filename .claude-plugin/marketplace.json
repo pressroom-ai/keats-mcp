@@ -1,0 +1,6 @@
+{
+  "name": "keats",
+  "description": "Keats's MCP server for Claude Code.",
+  "owner": { "name": "Keats", "url": "https://getkeats.com" },
+  "plugins": [{ "name": "keats", "source": "./", "description": "Get your brand named when buyers ask ChatGPT and other AI assistants what to buy: find where rivals are named instead of you, draft each fix, and prove it worked." }]
+}

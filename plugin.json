@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "keats",
+  "version": "1.0.0",
+  "description": "Get your brand named when buyers ask ChatGPT and other AI assistants what to buy: find where rivals are named instead of you, draft each fix, and prove it worked.",
+  "author": { "name": "Keats", "url": "https://getkeats.com" },
+  "homepage": "https://getkeats.com/docs/agents",
+  "repository": "https://github.com/pressroom-ai/keats-mcp",
+  "license": "MIT",
+  "keywords": ["aeo", "ai-visibility", "generative-engine-optimization", "seo", "mcp"]
+}
