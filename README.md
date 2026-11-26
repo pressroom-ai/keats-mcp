@@ -1,6 +1,7 @@
 # Keats MCP server
 
 [![mcptry](https://mcptry.com/badge/com.getkeats/keats)](https://mcptry.com/servers/com.getkeats/keats)
+[![Keats MCP connector](https://glama.ai/mcp/connectors/com.getkeats/keats/badges/score.svg)](https://glama.ai/mcp/connectors/com.getkeats/keats)
 
 <img src="logo.png" alt="Keats" width="96" align="right">
 
