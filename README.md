@@ -1,5 +1,7 @@
 # Keats MCP server
 
+[![mcptry](https://mcptry.com/badge/com.getkeats/keats)](https://mcptry.com/servers/com.getkeats/keats)
+
 <img src="logo.png" alt="Keats" width="96" align="right">
 
 **Get your brand named when buyers ask AI what to buy, and let your AI agent do the work.**
